@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "console error",
+    "url": "https://browser.sentry-cdn.com/10.73.0/bundle.tracing.min.js",
+    "detail": "Error while loading theme_fairphone.f_js_newsletter: Cannot read properties of null (reading 'addEventListener') TypeError: Cannot read properties of null (reading 'addEventListener')\n    at https://www.fairphone.com/web/assets/3649023-e68945f/2/web.assets_frontend_lazy.min.js:10053:843\n    at https://www.fairphone.com/web/assets/3649020-9361755/2/web.assets_frontend_minimal.min.js:9:63\n    at new Promise (<anonymous>)\n    at processJob (https://www.fairphone.com/web/assets/3649020-9361755/2/web.assets_frontend_minimal.min.js:9:9)\n    at Object.processJobs (https://www.fairphone.com/web/assets/3649020-9361755/2/web.assets_frontend_minimal.min.js:17:1)\n    at https://www.fairphone.com/web/assets/3649020-9361755/2/web.assets_frontend_minimal.min.js:10:110",
+    "first_party": false,
+    "verdict": "report",
+    "reason": "Third-party script"
+  },
+  {
+    "kind": "console error",
+    "url": "https://browser.sentry-cdn.com/10.73.0/bundle.tracing.min.js",
+    "detail": "Permissions policy violation: unload is not allowed in this document.",
+    "first_party": false,
+    "verdict": "report",
+    "reason": "Third-party script"
+  },
+  {
+    "kind": "console error",
+    "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6Ld1DCMpAAAAANxXJa5Cvb3f6JiapyGDuUhrg1Kl&co=aHR0cHM6Ly93d3cuZmFpcnBob25lLmNvbTo0NDM.&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=jqjszz8zwhxi",
+    "detail": "requestStorageAccess: Permission denied.",
+    "first_party": false,
+    "verdict": "report",
+    "reason": "Third-party script"
+  }
+]
