@@ -1,0 +1,301 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6068","/nl/thank-you-for-optin","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","7108","/de/fairbuds-2","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6037","/fr/kids-first-smartphone","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","7267","/nl/stories/fairphone-wins-2024-koning-willem-i-prize","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6172","/software-longevity","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6611","/nl/legal/data-disclosure-statement","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6480","/de/black-friday","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","7195","/nl/keep-club-fairphone-referral","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","7711","/fr/the-one-that-lasts","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6250","/fr/open-source","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6669","/nl/event","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6345","/fr/switch-to-something-new","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6746","/nl","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","8149","/nl/resources-policies","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","7320","/fr/switch-to-fair","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","5469","/de/spare-parts","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6439","/fr/bootloader-unlocking-code-for-fairphone","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6253","/fairphone-for-business-resellers/country/luxembourg-133","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6234","/accessories","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6915","/fr/sales-partner","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6461","/nl/team","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","8894","/keep-club-fairphone","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6011","/nl/the-fairphone-gen-6","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","5341","/de/the-fairphone-gen-6-plus-e-operating-system","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6250","/nl/configure/the-fairphone-gen-6-plus-2","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6171","/nl/recycle","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6697","/nl/audio","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6418","/de/warranty","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","7075","/fr/the-fairphone-gen-6-plus","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
+"
+    Data:     one page from this week's sample of the sitemap (max 30 pages, robots.txt respected).
+    Steps:    1. Open the page in a fresh browser and record every answer of 400 or above,
+                 every uncaught script error and every console error while it loads.
+              2. Sort each finding: FAIL (the shop must act) or REPORT (shown only).
+    Expected: no FAIL findings: the page answers below 400, the shop's own scripts don't
+              crash, its own scripts and styles load, its server answers no 5xx.
+              REPORT findings (third-party tools, missing images, console messages) are
+              listed in the report but don't fail the job.
+    ","6003","/nl/speak-up","tests.detection","2026-12-15","passed","2026-12-15","","test_site_health","",""
