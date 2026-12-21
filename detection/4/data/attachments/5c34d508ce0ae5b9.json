@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "console error",
+    "url": "https://browser.sentry-cdn.com/10.73.0/bundle.tracing.min.js",
+    "detail": "Error in init handler for \"accessoryProductModal\": TypeError: Converting circular structure to JSON\n    --> starting at object with constructor 'Window'\n    --- property 'window' closes the circle\n    at JSON.stringify (<anonymous>)\n    at Observable.set (https://www.fairphone.com/web/assets/3665706-5a9a4fd/2/web.assets_frontend_lazy.min.js:9867:158)\n    at https://www.fairphone.com/web/assets/3665706-5a9a4fd/2/web.assets_frontend_lazy.min.js:9879:169",
+    "first_party": false,
+    "verdict": "report",
+    "reason": "Third-party script"
+  },
+  {
+    "kind": "console error",
+    "url": "https://browser.sentry-cdn.com/10.73.0/bundle.tracing.min.js",
+    "detail": "Permissions policy violation: unload is not allowed in this document.",
+    "first_party": false,
+    "verdict": "report",
+    "reason": "Third-party script"
+  },
+  {
+    "kind": "console error",
+    "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6Ld1DCMpAAAAANxXJa5Cvb3f6JiapyGDuUhrg1Kl&co=aHR0cHM6Ly93d3cuZmFpcnBob25lLmNvbTo0NDM.&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=a5zjdsrfqn8p",
+    "detail": "requestStorageAccess: Permission denied.",
+    "first_party": false,
+    "verdict": "report",
+    "reason": "Third-party script"
+  }
+]
