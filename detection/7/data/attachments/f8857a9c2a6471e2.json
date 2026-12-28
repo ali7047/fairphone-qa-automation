@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "console error",
+    "url": "https://sandbox-franz.fairphone.com/47eed602-ae7f-49c5-8070-a7c31a703151/branch/release-test/dist/yotpo-lib.iife.js",
+    "detail": "No customer email found",
+    "first_party": true,
+    "verdict": "report",
+    "reason": "Shop's script logged an error"
+  },
+  {
+    "kind": "console error",
+    "url": "https://sandbox-franz.fairphone.com/47eed602-ae7f-49c5-8070-a7c31a703151/branch/release-test/dist/yotpo-lib.iife.js",
+    "detail": "No customer found",
+    "first_party": true,
+    "verdict": "report",
+    "reason": "Shop's script logged an error"
+  },
+  {
+    "kind": "script error",
+    "url": "https://cdn-widgetsrepository.yotpo.com/widget-assets/widget-loyalty-campaigns/app.v0.13.0-4610.js",
+    "detail": "Cannot read properties of null (reading 'appendChild')",
+    "first_party": false,
+    "verdict": "report",
+    "reason": "Third-party script crashed"
+  },
+  {
+    "kind": "console error",
+    "url": "https://www.fairphone.com/web/assets/3686644-5ccbf7a/2/web.assets_frontend_lazy.min.js",
+    "detail": "Permissions policy violation: unload is not allowed in this document.",
+    "first_party": true,
+    "verdict": "report",
+    "reason": "Shop's script logged an error"
+  }
+]

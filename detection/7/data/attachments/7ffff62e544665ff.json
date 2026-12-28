@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "console error",
+    "url": "https://www.fairphone.com/web/assets/3686644-5ccbf7a/2/web.assets_frontend_lazy.min.js",
+    "detail": "Permissions policy violation: unload is not allowed in this document.",
+    "first_party": true,
+    "verdict": "report",
+    "reason": "Shop's script logged an error"
+  },
+  {
+    "kind": "console error",
+    "url": "https://www.fairphone.com/web/assets/3686644-5ccbf7a/2/web.assets_frontend_lazy.min.js",
+    "detail": "Permissions policy violation: unload is not allowed in this document.",
+    "first_party": true,
+    "verdict": "report",
+    "reason": "Shop's script logged an error"
+  }
+]

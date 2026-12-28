@@ -1,0 +1,10 @@
+[
+  {
+    "kind": "script error",
+    "url": "https://www.fairphone.com/web/assets/3649023-e68945f/2/web.assets_frontend_lazy.min.js",
+    "detail": "Cannot read properties of null (reading 'addEventListener')",
+    "first_party": true,
+    "verdict": "fail",
+    "reason": "Shop's own script crashed"
+  }
+]
